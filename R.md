@@ -31,7 +31,8 @@ gt fue utilizado para crear tablas programáticas. Este paquete ofrece opciones 
 Este paquete, el cual es un port para R de javascript, permite crear mapas dinámicos e interactivos
 > This package, which is a port for R from JavaScript, allows the creation of dynamic and interactive maps.
 
-#[Terra](https://rspatial.github.io/terra/).
+
+# [Terra](https://rspatial.github.io/terra/).
 <p align="center">
 <img src="https://rspatial.github.io/terra/logo.png" height="150">
 </p>
