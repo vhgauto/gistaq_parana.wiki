@@ -18,7 +18,7 @@ La Wiki contiene lo siguiente:
 
 3. **Quarto.**
 
-4. Git.
+4. **Git**.
 
 
 
