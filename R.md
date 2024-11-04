@@ -10,10 +10,10 @@ La mayor parte del proyecto se ha desarrollado con el lenguaje de R, para lo cua
 <img src="https://www.tidyverse.org/css/images/hex/readr.png" height="100"><img src="https://www.tidyverse.org/css/images/hex/stringr.png" height="100"><img src="https://www.tidyverse.org/css/images/hex/tidyr.png" height="100"><img src="https://www.tidyverse.org/css/images/hex/purrr.png" height="100">
 </p>
 
-Tidyverse es una **[colección de paquetes de R](https://www.tidyverse.org/packages/)** diseñada para la ciencia de datos. Todos los paquetes comparten una filosofía de diseño subyacente, una gramática y estructuras de datos. Particularmente, para el proyecto en cuestión se lo utilizó para procesar texto; cargar y limpiar datos de calidad del agua en formatos tabulares; manipular y reorganizar columnas y filas para crear estructuras de datos adecuadas; cargar fechas; visualizar datos mediante gráficos de tendencias de calidad; realizar los mapas; Integrar múltiples fuentes de datos de manera estructurada para facilitar el análisis; entre otros.
+Tidyverse es una **[colección de paquetes de R](https://www.tidyverse.org/packages/)** diseñada para la ciencia de datos. Todos los paquetes comparten una filosofía de diseño subyacente, una gramática y estructuras de datos. Particularmente, para el proyecto en cuestión se lo utilizó para procesar, cargar y manipular parámetros fisicoquímicos del agua en formatos tabulares; reorganizar y calcular nuevas columnas y filas para crear estructuras de datos de utilidad; cargar fechas; generar figuras de variación de los parámetros a lo largo de la transecta sobre el río Paraná, y las correlaciones entre estos, y firmas espectrales; realizar el mapa de la región de interés; e integrar múltiples fuentes de datos de manera estructurada para facilitar el análisis, y su almacenamiento
 
 
->Tidyverse is a [collection of R packages](https://www.tidyverse.org/packages/) designed for data science. All packages share an underlying design philosophy, grammar, and data structures. In this specific project, it was used for tasks such as text processing, loading and cleaning water quality data in tabular formats, managing and reorganizing columns and rows to create suitable data structures, loading dates, visualizing quality trends, creating maps, and integrating multiple data sources to facilitate analysis, among other functions.
+>Tidyverse is a [collection of R packages](https://www.tidyverse.org/packages/) designed for data science. All packages share an underlying design philosophy, grammar, and data structures. Specifically, for the project in question, it was used to process, load, and manipulate physicochemical water parameters in tabular formats; reorganize and calculate new columns and rows to create useful data structures; load dates; generate figures showing the variation of parameters along the transect on the Paraná River, and the correlations between these and spectral signatures; create the map of the region of interest; and integrate multiple data sources in a structured manner to facilitate analysis and storage
 
 
 # [gt](https://gt.rstudio.com/).
@@ -49,7 +49,20 @@ Es un paquete que permite crear gráficos dinámicos de ggplot.
 >Is a tool that allows you to create dynamic ggplot graphs.
 
 
-# Targets.
+# [Targets](https://books.ropensci.org/targets/).
 <p align="center">
 <img src="https://docs.ropensci.org/targets/logo.svg" height="150">
 </p>
+
+Esta librería se encarga de ejecutar funciones específicas a partir de un cambio en un archivo **_.xls_** en donde se registran los resultados de los análisis fisicoquímicos de las muestras tomadas.
+> This library is responsible for executing specific functions based on a change in an .xls file where the results of the physicochemical analyses of the samples taken are recorded.
+
+
+# [renv](https://rstudio.github.io/renv/articles/renv.html).
+<p align="center">
+<img src="https://docs.ropensci.org/targets/logo.svg" height="150">
+</p>
+
+Este paquete permite crear se utiliza para crear entornos de R reproducibles. Este generar un archivo renv.lock para verificar y constatar que todas las liberias y todas las dependencias de cada paquete se mantenga consistente y constante entre sí.
+
+> This package is used to create reproducible R environments. It generates a renv.lock file to verify and ensure that all libraries and dependencies of each package remain consistent and stable with each other.
