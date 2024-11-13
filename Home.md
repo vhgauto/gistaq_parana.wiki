@@ -5,17 +5,17 @@ Bienvenidos a la Wiki del Proyecto Paraná 2023! Aquí, podrán encontrar los le
 La Wiki contiene lo siguiente:
 
 1. **R.**
-   * Tidyverse.
-   * Gt.
-   * Leaflet.
-   * Terra.
-   * Ggigraph.
-   * Targets.
-   * Renv.
+   * tidyverse.
+   * gt.
+   * leaflet.
+   * terra.
+   * ggigraph.
+   * targets.
+   * renv.
 
 
 2. **Python.**
-   * Request y json
+   * request y json
 
 3. **Quarto.**
 
